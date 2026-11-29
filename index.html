@@ -90,6 +90,10 @@ h2 { font-size: 16px; font-family: var(--font-body); font-weight: 500; color: va
 .entry h3 { font-size: 24px; font-weight: 500; line-height: 1.2; }
 .role { color: var(--muted); margin: 2px 0 8px; }
 .entry ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+.tar { margin: 0; display: grid; grid-template-columns: 6.5em 1fr; column-gap: 14px; row-gap: 8px; }
+.tar dt { color: var(--muted); }
+.tar dd { margin: 0; }
+.tar dd ul { gap: 4px; }
 .entry li::marker { color: var(--accent); }
 .entries { display: grid; gap: 32px; }
 
@@ -362,11 +366,14 @@ footer { padding-top: 32px; border-top: 1px solid var(--line); font-family: var(
           <div>
             <h3>Matrix Labs</h3>
             <p class="role">AI Engineer · Toronto</p>
-            <ul>
-              <li>Worked on <a href="https://agent-launcher-homepage.whitematrix.workers.dev/en">Agent Launcher</a>, a desktop app that wraps coding-agent CLIs (Claude Code, Codex, Gemini CLI, and others) so people who don't use the terminal can install and run them in one click.</li>
-              <li>Added Google's Gemini CLI as a supported agent and fixed how its sessions are saved and resumed.</li>
-              <li>Designed quantitative trading strategies with Bayesian hyperparameter optimization (10.48% backtest return) for agents on World3's AI agent platform.</li>
-            </ul>
+            <dl class="tar">
+              <dt>Task</dt>
+              <dd>Design <a href="https://agent-launcher-homepage.whitematrix.workers.dev/en">Agent Launcher</a></dd>
+              <dt>Action</dt>
+              <dd><ul><li>Add Google's Gemini CLI as a supported agent</li><li>Migrate Gemini CLI login from Google account to API key</li></ul></dd>
+              <dt>Result</dt>
+              <dd><ul><li>6 coding-agent CLIs in one app, installed in one click</li><li>Knowledge sharing with a 15-person engineering team</li></ul></dd>
+            </dl>
           </div>
           <svg class="thumb exp-pic" viewBox="0 0 320 180" role="img" aria-label="Agent Launcher window listing Claude Code, Codex and Gemini CLI, each with a one-click Run button">
             <rect class="soft" x="20" y="12" width="280" height="156" rx="8"/><rect class="ln" x="20" y="12" width="280" height="156" rx="8"/>
@@ -382,10 +389,14 @@ footer { padding-top: 32px; border-top: 1px solid var(--line); font-family: var(
           <div>
             <h3>PRE AI</h3>
             <p class="role">AI Engineer · Toronto</p>
-            <ul>
-              <li>Designed an AI makeup and outfit recommendation app that pairs an image classifier with LLM prompting to turn user photos into tailored suggestions.</li>
-              <li>Ran a human evaluation to choose a more cost-efficient model tier: 94% lower API cost and 40% lower latency at the same quality bar.</li>
-            </ul>
+            <dl class="tar">
+              <dt>Task</dt>
+              <dd>Makeup and outfit recommendation system</dd>
+              <dt>Action</dt>
+              <dd><ul><li>Image classifier</li><li>LLM prompting</li><li>Human evaluation to choose a model tier</li></ul></dd>
+              <dt>Result</dt>
+              <dd><ul><li>94% lower API cost ($10.00 → $0.60) per 1M output tokens</li><li>40% lower latency (20 s → 12 s)</li></ul></dd>
+            </dl>
           </div>
           <svg class="thumb exp-pic" viewBox="0 0 320 180" role="img" aria-label="Phone showing a face photo turned into makeup colour suggestions">
             <rect class="soft" x="106" y="10" width="108" height="160" rx="14"/><rect class="ln" x="106" y="10" width="108" height="160" rx="14"/>
@@ -469,10 +480,14 @@ footer { padding-top: 32px; border-top: 1px solid var(--line); font-family: var(
           <div>
             <h3>Bank of Montreal</h3>
             <p class="role">Software Developer, Co-op · Toronto</p>
-            <ul>
-              <li>Trained LSTM models for text entity extraction: accuracy went from 80% to 96% on structured documents and from 70% to 92% on semi-structured ones.</li>
-              <li>Added visual question answering for semi-structured documents, choosing the best method per document type.</li>
-            </ul>
+            <dl class="tar">
+              <dt>Task</dt>
+              <dd>Text entity extraction</dd>
+              <dt>Action</dt>
+              <dd><ul><li>Preprocessing</li><li>Processing (train models)</li><li>Postprocessing</li></ul></dd>
+              <dt>Result</dt>
+              <dd><ul><li>80% → 96% prediction accuracy on structured documents</li><li>70% → 92% prediction accuracy on semi-structured and unstructured documents</li></ul></dd>
+            </dl>
           </div>
           <svg class="thumb exp-pic" viewBox="0 0 320 180" role="img" aria-label="A document with extracted fields highlighted, and accuracy rising from 80 to 96 percent and from 70 to 92 percent">
             <rect x="22" y="14" width="104" height="152" rx="4" fill="var(--surface)" stroke="var(--line)"/>
@@ -492,10 +507,16 @@ footer { padding-top: 32px; border-top: 1px solid var(--line); font-family: var(
           <div>
             <h3>Amazon</h3>
             <p class="role">Software Development Engineer, Intern · Vancouver</p>
-            <ul>
-              <li>Redesigned the S3 load generator's networking and threading from blocking to non-blocking, raising throughput from 40K to 70K TPS.</li>
-              <li>Halved the hosts needed per test scenario, my part of the team's continuous load-testing effort, saving about $231K per month.</li>
-            </ul>
+            <dl class="tar">
+              <dt>Task</dt>
+              <dd>Load generator redesign</dd>
+              <dt>Action</dt>
+              <dd><ul><li>Redesign networking model</li><li>Redesign threading model</li></ul></dd>
+              <dt>Result</dt>
+              <dd><ul><li>75% higher sustained throughput (40K → 70K TPS)</li><li>50% fewer hosts per test scenario (10 → 5)</li><li>$231K cost saving each month</li></ul></dd>
+              <dt>Future work</dt>
+              <dd>Continuous load testing</dd>
+            </dl>
           </div>
           <svg class="thumb exp-pic" viewBox="0 0 320 180" role="img" aria-label="A load generator sending many requests to an S3 bucket, throughput rising from 40K to 70K per second">
             <rect class="soft" x="22" y="30" width="78" height="56" rx="6"/><rect class="ln" x="22" y="30" width="78" height="56" rx="6"/>
