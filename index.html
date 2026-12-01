@@ -246,7 +246,7 @@ footer { padding-top: 32px; border-top: 1px solid var(--line); font-family: var(
       </div>
       <div class="carousel" aria-roledescription="carousel" aria-label="Stanford Probability for AI projects">
       <div class="slides" id="slides">
-      <div class="feature" role="group" aria-roledescription="slide" aria-label="1 of 6: Word Detective">
+      <div class="feature" role="group" aria-roledescription="slide" aria-label="1 of 7: Word Detective">
         <span class="tag">LLM evaluation · Conditional probability</span>
         <h3>Word Detective</h3>
         <p>Which words give away AI-written text? Word Detective compares AI and human answers to the same questions and ranks the words whose chance of appearing differs most.</p>
@@ -259,7 +259,7 @@ footer { padding-top: 32px; border-top: 1px solid var(--line); font-family: var(
         <a class="cta" href="https://pai.stanford.edu/pai1/portfolio/54wdeVlEVTeFHHkxBKWdM9Tz99r2/ai-text">Open Word Detective ↗</a>
       </div>
 
-      <div class="feature" role="group" aria-roledescription="slide" aria-label="2 of 6: Inference Time Calculator">
+      <div class="feature" role="group" aria-roledescription="slide" aria-label="2 of 7: Inference Time Calculator">
         <span class="tag">Inference-time scaling · pass@k</span>
         <h3>Inference Time Calculator</h3>
         <p>How many copies of an AI model should try the same bug before one of them fixes it? Pick a number and run them.</p>
@@ -276,7 +276,7 @@ footer { padding-top: 32px; border-top: 1px solid var(--line); font-family: var(
         <a class="cta" href="https://pai.stanford.edu/pai1/portfolio/54wdeVlEVTeFHHkxBKWdM9Tz99r2/inference-time">Open Inference Time Calculator ↗</a>
       </div>
 
-      <div class="feature" role="group" aria-roledescription="slide" aria-label="3 of 6: Small Art Model">
+      <div class="feature" role="group" aria-roledescription="slide" aria-label="3 of 7: Small Art Model">
         <span class="tag">Generative modeling · Sampling</span>
         <h3>Small Art Model</h3>
         <p>A short probabilistic story paints a city at night: random building heights, offices or apartments, and windows lit by chance. Every run is a new city.</p>
@@ -292,7 +292,7 @@ footer { padding-top: 32px; border-top: 1px solid var(--line); font-family: var(
         <a class="cta" href="https://pai.stanford.edu/pai1/portfolio/54wdeVlEVTeFHHkxBKWdM9Tz99r2/small-art-model">Open Small Art Model ↗</a>
       </div>
 
-      <div class="feature" role="group" aria-roledescription="slide" aria-label="4 of 6: The Hidden Chamber">
+      <div class="feature" role="group" aria-roledescription="slide" aria-label="4 of 7: The Hidden Chamber">
         <span class="tag">Statistical inference · MLE</span>
         <h3>The Hidden Chamber</h3>
         <p>In 2017 physicists found a hidden room in the Great Pyramid by counting muons from space under it. The Hidden Chamber does the same in a pyramid of its own and finds the missing stone by maximum likelihood.</p>
@@ -305,7 +305,7 @@ footer { padding-top: 32px; border-top: 1px solid var(--line); font-family: var(
         <a class="cta" href="https://pai.stanford.edu/pai1/portfolio/54wdeVlEVTeFHHkxBKWdM9Tz99r2/hidden-chamber">Open The Hidden Chamber ↗</a>
       </div>
 
-      <div class="feature" role="group" aria-roledescription="slide" aria-label="5 of 6: Forest or farmland?">
+      <div class="feature" role="group" aria-roledescription="slide" aria-label="5 of 7: Forest or farmland?">
         <span class="tag">Remote sensing · Logistic regression</span>
         <h3>Forest or farmland?</h3>
         <p>Can a machine tell forest from farmland in a satellite photo? It measures three things in each patch of land and logistic regression turns them into the chance that the patch is forest.</p>
@@ -323,7 +323,7 @@ footer { padding-top: 32px; border-top: 1px solid var(--line); font-family: var(
         <a class="cta" href="https://pai.stanford.edu/pai1/portfolio/54wdeVlEVTeFHHkxBKWdM9Tz99r2/forest-or-farmland">Open Forest or farmland? ↗</a>
       </div>
 
-      <div class="feature" role="group" aria-roledescription="slide" aria-label="6 of 6: Rewrite GPT-2">
+      <div class="feature" role="group" aria-roledescription="slide" aria-label="6 of 7: Rewrite GPT-2">
         <span class="tag">LLM interpretability · Model editing</span>
         <h3>Rewrite GPT-2</h3>
         <p>Where does GPT-2 keep the fact that the Louvre is in Paris? Rewrite GPT-2 finds it, then edits one row of the model so it believes Rome.</p>
@@ -340,6 +340,23 @@ footer { padding-top: 32px; border-top: 1px solid var(--line); font-family: var(
         </div>
         <a class="cta" href="https://pai.stanford.edu/pai1/portfolio/54wdeVlEVTeFHHkxBKWdM9Tz99r2/rewrite-gpt2">Open Rewrite GPT-2 ↗</a>
       </div>
+      <div class="feature" role="group" aria-roledescription="slide" aria-label="7 of 7: The AI doctor">
+        <span class="tag">LLM calibration · AI oversight</span>
+        <h3>The AI doctor</h3>
+        <p>When an AI doctor says it is 85% sure, is it right 85% of the time? The AI doctor checks a frontier AI on a 1,021-question medical exam, then sets the boundary for which answers a doctor must check.</p>
+        <div class="stage-wrap">
+          <div id="doc" aria-label="How often the AI was right at each confidence it gave, and which of 1,021 answers it gives alone or sends to a doctor"></div>
+          <div class="toggle on-stage" id="docToggle" role="group" aria-label="One boundary for every question, or a stricter one for patient care">
+            <button type="button" data-s="0" aria-pressed="true">One boundary</button><button type="button" data-s="1" aria-pressed="false">Patient care stricter</button>
+          </div>
+        </div>
+        <div class="stats">
+          <div><b>1,021</b><span>exam questions</span></div>
+          <div><b>94%</b><span>right when it said 80%</span></div>
+          <div><b>0</b><span>patient-care answers unchecked</span></div>
+        </div>
+        <a class="cta" href="https://pai.stanford.edu/pai1/portfolio/54wdeVlEVTeFHHkxBKWdM9Tz99r2/ai-doctor">Open The AI doctor ↗</a>
+      </div>
       </div>
       <div class="carousel-nav">
         <button type="button" class="arrow" id="prev" aria-label="Previous project">←</button>
@@ -350,6 +367,7 @@ footer { padding-top: 32px; border-top: 1px solid var(--line); font-family: var(
           <button type="button" class="dot" aria-label="Show The Hidden Chamber"></button>
           <button type="button" class="dot" aria-label="Show Forest or farmland?"></button>
           <button type="button" class="dot" aria-label="Show Rewrite GPT-2"></button>
+          <button type="button" class="dot" aria-label="Show The AI doctor"></button>
         </div>
         <button type="button" class="arrow" id="next" aria-label="Next project">→</button>
       </div>
@@ -850,6 +868,62 @@ footer { padding-top: 32px; border-top: 1px solid var(--line); font-family: var(
       });
       host.querySelector("#vreRow").setAttribute("opacity", s);
       host.querySelector("#vreNote").setAttribute("opacity", s);
+      btns.forEach((b) => b.setAttribute("aria-pressed", String(+b.dataset.s === s)));
+    }
+    let auto = matchMedia("(prefers-reduced-motion: reduce)").matches ? null : setInterval(() => render(btns[0].getAttribute("aria-pressed") === "true" ? 1 : 0), 3500);
+    btns.forEach((b) => b.addEventListener("click", () => { clearInterval(auto); render(+b.dataset.s); }));
+    render(0);
+  })();
+
+  // The AI doctor: said vs. right (numbers from the course app), and who checks each of the 1,021 answers.
+  (() => {
+    const W = 640, H = 400, f = "Literata, Georgia, serif";
+    let svg = `<rect width="${W}" height="${H}" rx="6" fill="#0b1026"/>`;
+    // left: calibration chart, 50%..100% on both axes
+    const ax = 64, ay = 300, sz = 210, X = (v) => ax + (v - 50) / 50 * sz, Y = (v) => ay - (v - 50) / 50 * sz;
+    svg += `<text x="${ax}" y="40" font-family="${f}" font-size="14" fill="#e4ecf8">Is "I'm 80% sure" honest?</text>`;
+    svg += `<rect x="${ax}" y="${ay - sz}" width="${sz}" height="${sz}" fill="none" stroke="#3b5a85" stroke-width=".8"/>`;
+    [60, 80, 100].forEach((v) => {
+      svg += `<text x="${X(v)}" y="${ay + 18}" text-anchor="middle" font-family="${f}" font-size="11" fill="#9db0cc">${v}%</text>`;
+      svg += `<text x="${ax - 8}" y="${Y(v) + 4}" text-anchor="end" font-family="${f}" font-size="11" fill="#9db0cc">${v}%</text>`;
+    });
+    svg += `<text x="${ax + sz / 2}" y="${ay + 40}" text-anchor="middle" font-family="${f}" font-size="12" fill="#9db0cc">what it said</text>`;
+    svg += `<text transform="translate(${ax - 42} ${ay - sz / 2}) rotate(-90)" text-anchor="middle" font-family="${f}" font-size="12" fill="#9db0cc">how often it was right</text>`;
+    svg += `<line x1="${X(50)}" y1="${Y(50)}" x2="${X(100)}" y2="${Y(100)}" stroke="#9db0cc" stroke-dasharray="4 4" opacity=".7"/>`;
+    svg += `<text x="${X(76)}" y="${Y(68)}" font-family="${f}" font-size="10.5" fill="#9db0cc" transform="rotate(-45 ${X(76)} ${Y(68)})">said = right</text>`;
+    [[60, 68], [80, 94], [100, 99]].forEach(([said, right]) => {
+      svg += `<line x1="${X(said)}" y1="${Y(said)}" x2="${X(said)}" y2="${Y(right) + 7}" stroke="#f07ce8" stroke-width="1.5"/>`;
+      svg += `<circle cx="${X(said)}" cy="${Y(said)}" r="3" fill="#9db0cc"/>`;
+      svg += `<circle cx="${X(said)}" cy="${Y(right)}" r="7" fill="#f07ce8"/>`;
+      svg += `<text x="${X(said) - 11}" y="${Y(right) + 4}" text-anchor="end" font-family="${f}" font-size="12" fill="#f07ce8">${right}%</text>`;
+    });
+    svg += `<text x="${ax}" y="${H - 22}" font-family="${f}" font-size="11.5" fill="#f0bd4f">Right more often than it says: underconfident.</text>`;
+    // right: 1,021 answers as dots
+    const gx0 = 352, gy0 = 64, cols = 33, gap = 8.4;
+    svg += `<text id="docHead" x="${gx0}" y="40" font-family="${f}" font-size="14" fill="#e4ecf8"></text>`;
+    for (let k = 0; k < 1021; k++) svg += `<circle class="ans" cx="${gx0 + (k % cols) * gap + 3}" cy="${gy0 + Math.floor(k / cols) * gap + 3}" r="2.9"/>`;
+    const ly = gy0 + 31 * gap + 18;
+    [["#7fd3ff", "answers alone", 0], ["#f0bd4f", "wrong, unchecked", 96], ["#f07ce8", "to a doctor", 212]].forEach(([c, t, dx], i) => {
+      svg += `<circle cx="${gx0 + dx + 5}" cy="${ly - 4}" r="4" fill="${c}" opacity="${i === 2 ? 0.55 : 1}"/><text x="${gx0 + dx + 14}" y="${ly}" font-family="${f}" font-size="11" fill="#9db0cc">${t}</text>`;
+    });
+    svg += `<text id="docNums" x="${gx0}" y="${ly + 26}" font-family="${f}" font-size="12.5" fill="#e4ecf8"></text>`;
+    const host = document.getElementById("doc");
+    host.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%" style="display:block;border-radius:6px">${svg}</svg>`;
+    const dots = [...host.querySelectorAll(".ans")], btns = [...document.querySelectorAll("#docToggle button")];
+    const states = [
+      { alone: 500, wrong: 6, head: "Boundary 99% for every question" },
+      { alone: 305, wrong: 4, head: "Patient care 100%, basic science 99%" },
+    ];
+    function render(s) {
+      const { alone, wrong, head } = states[s];
+      dots.forEach((d, k) => {
+        const isWrong = k < alone && k % Math.floor(alone / wrong) === Math.floor(alone / wrong) - 1 && k < Math.floor(alone / wrong) * wrong;
+        d.setAttribute("fill", k >= alone ? "#f07ce8" : isWrong ? "#f0bd4f" : "#7fd3ff");
+        d.setAttribute("fill-opacity", k >= alone ? 0.55 : 1);
+        d.setAttribute("r", isWrong ? 3.6 : 2.9);
+      });
+      host.querySelector("#docHead").textContent = head;
+      host.querySelector("#docNums").textContent = `${alone} alone · ${wrong} wrong · ${1021 - alone} to a doctor`;
       btns.forEach((b) => b.setAttribute("aria-pressed", String(+b.dataset.s === s)));
     }
     let auto = matchMedia("(prefers-reduced-motion: reduce)").matches ? null : setInterval(() => render(btns[0].getAttribute("aria-pressed") === "true" ? 1 : 0), 3500);
